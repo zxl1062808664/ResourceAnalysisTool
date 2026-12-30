@@ -1,0 +1,5 @@
+{
+  "name": "Zxl.AssetAnalyzer.Runtime",
+  "rootNamespace": "Zxl.AssetAnalyzer",
+  "autoReferenced": true
+}

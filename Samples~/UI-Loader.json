@@ -1,0 +1,13 @@
+{
+  "options": {
+    "yoo": 0, "hybrid": 0, "addressables": 0, "includeResources": true,
+    "scripts": true, "configs": true, "nativeBundles": true, "streaming": true, "custom": true,
+    "similarity": true, "inspectObjects": true, "watch": true, "sampleNative": true,
+    "platform": "Active", "roots": "", "exclude": "", "protectedPaths": "Assets/Plugins;Assets/Editor",
+    "history": "", "extensions": "json;txt;xml;csv;yaml;yml;tsv;ini;bytes",
+    "budgetMs": 10, "maxTextMB": 12, "largeTexture": 2048, "highTriangles": 60000,
+    "rules": [{"method":"UIManager.Open","directory":"Assets/UI","extension":".prefab","argument":0,"pattern":"","type":"GameObject"}],
+    "scopes": []
+  },
+  "marks": [], "presets": [], "query": "", "layout": "", "english": false
+}

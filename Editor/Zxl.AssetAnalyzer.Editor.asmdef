@@ -1,0 +1,7 @@
+{
+  "name": "Zxl.AssetAnalyzer.Editor",
+  "rootNamespace": "Zxl.AssetAnalyzer",
+  "includePlatforms": ["Editor"],
+  "references": ["Zxl.AssetAnalyzer.Runtime"],
+  "autoReferenced": true
+}
